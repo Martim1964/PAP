@@ -7,7 +7,7 @@
 // Definição das credenciais de acesso à base de dados
 $db_servidor   = "localhost";
 $db_utilizador = "root";
-$db_password   = "";
+$db_password   = "mARTIM1904";
 $db_nome       = "pap_db";
 
 // Criação da conexão utilizando a classe mysqli (Estilo POO)

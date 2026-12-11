@@ -103,7 +103,7 @@
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item text-danger" href="../actions/logout.php">Terminar sessão</a></li>
                         </ul>
-                    </li>
+                    </li>\
                 <?php else: ?>
                     <li class="nav-item">
                         <a class="nav-link" href="../pages/login.php">
